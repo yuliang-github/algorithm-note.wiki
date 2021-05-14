@@ -1,9 +1,7 @@
 <details>
-```java
-public void toStringTest() {
-        OrderExecuteCommand command = new OrderExecuteCommand();
-        command.setAppId("123");
-        System.out.println(command);
-    }
-```
+  <summary>折叠代码块</summary>
+  <pre><code> 
+     System.out.println("虽然可以折叠代码块");
+     System.out.println("但是代码无法高亮");
+  </code></pre>
 </details>
